@@ -1,1 +1,24 @@
-Welcome to the titanicPEC2020 wiki!
+# ¡Bienvenido a la Wiki del proyecto titanicPEC2020!
+
+Este repositorio se ha creado para la práctica 2 de la asignatura Tiplología y Ciclo de Vida de los Datos de la UOC.
+
+***
+
+## Componentes del grupo de la práctica:
+
+Luís García Tarraga
+
+Marco Emilio Rodríguez Serrano
+
+***
+
+## Archivos
+
+El proyecto se compone de 2 archivos:
+
+> * **lgarciatar_mrodrise_TCVD_Practica2.Rmd:** Se trata del notebook en R que realiza el preprocesamiento del dato y posteriores análisis.
+
+> * **lgarciatar_mrodrise_TCVD_Practica2_Marco.pdf:** Documento en formato pdf resultante de la exportación del fichero RMD a PDF.
+
+
+
