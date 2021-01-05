@@ -16,6 +16,8 @@ Marco Emilio Rodríguez Serrano
 
 El proyecto se compone de 2 archivos:
 
+> * **README.md:** Breve explicación del proyecto.
+
 > * **lgarciatar_mrodrise_TCVD_Practica2.Rmd:** Se trata del notebook en R que realiza el preprocesamiento del dato y posteriores análisis.
 
 > * **lgarciatar_mrodrise_TCVD_Practica2_Marco.pdf:** Documento en formato pdf resultante de la exportación del fichero RMD a PDF.
