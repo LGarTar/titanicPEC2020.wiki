@@ -20,5 +20,6 @@ El proyecto se compone de 2 archivos:
 
 > * **lgarciatar_mrodrise_TCVD_Practica2_Marco.pdf:** Documento en formato pdf resultante de la exportación del fichero RMD a PDF.
 
+> * **lgarciatar_mrodrise_TCVD_Practica2_Marco.html:** Documento en formato pdf resultante de la exportación del fichero RMD a HTML.
 
 
